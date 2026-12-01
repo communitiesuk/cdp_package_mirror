@@ -13,3 +13,4 @@ tippecanoe<3,>2.45
 mapclassify<3,>=2.6
 gptables>=2.0.2
 uk_address_matcher>=1.6.0
+afcharts>=1.2.0
